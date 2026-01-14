@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ThreadVerse · Creation Gate</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <style>
+    body {
+      background: #0d1117;
+      color: #ffffff; /* pure white for body text */
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      line-height: 1.65;
+    }
+
+    .hero {
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+
+    .hero h1 span {
+      color: #79c0ff;
+      text-shadow: 0 0 12px rgba(121,192,255,0.4);
+    }
+
+    .card {
+      background: #161b22; /* solid card surface for eye rest */
+      border: 1px solid #30363d;
+      border-radius: 1rem;
+      box-shadow: none;
+    }
+
+    .card h5, .card h4 {
+      color: #a6ffcb;
+      text-shadow: 0 0 8px rgba(166,255,203,0.35);
+    }
+
+    /* Accent keywords */
+    .kw-thread { color: #ffb86c; font-weight: 600; }
+    .kw-runnable { color: #7ee787; font-weight: 600; }
+    .kw-lambda { color: #d2a8ff; font-weight: 600; }
+
+    pre {
+      background: #010409;
+      color: #e6edf3;
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      overflow-x: auto;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      border: 1px solid #30363d;
+    }
+
+    pre:hover {
+      border-color: #58a6ff;
+    }
+
+    table thead th {
+      color: #f0f6fc;
+      background: #21262d;
+      font-weight: 600;
+    }
+
+    table tbody td {
+      color: #e6edf3;
+      background: transparent;
+    }
+
+    img.diagram {
+      border-radius: 1rem;
+      box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      opacity: 0.75;
+      font-size: 0.9rem;
+    }
+  
+    h1, h2, h3, h4, h5 {
+      color: #58a6ff; /* consistent blue for headings */
+    }
+
+  
+    /* ---------- READABILITY FIXES ---------- */
+    p, li, td, span, small {
+      color: #ffffff;
+      opacity: 1;
+    }
+
+    .lead {
+      color: #ffffff;
+      opacity: 0.9;
+    }
+
+    blockquote p {
+      color: #ffffff;
+      opacity: 0.95;
+    }
+
+    .fst-italic {
+      color: #d1d7de;
+      opacity: 1;
+    }
+
+    /* Remove accidental dimming */
+    .text-muted {
+      color: #ffffff !important;
+      opacity: 0.85 !important;
+    }
+
+    /* Package names & subtitles */
+    code {
+      color: #f0883e;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <h1 class="display-5 fw-bold">🧪 <span>com.shiv.threadverse.creation</span></h1>
+    <p class="lead mt-3">Where threads are born — deliberately, elegantly, and with purpose.</p>
+    <p class="fst-italic">“A thread is a worker. A task is the work.”</p>
+  </section>
+
+  <!-- MAP -->
+  <section class="container mb-5">
+    <h2 class="mb-4">🧭 The Grand Map of Thread Creation</h2>
+    <div class="table-responsive">
+      <table class="table table-dark table-striped table-hover align-middle">
+        <thead>
+          <tr>
+            <th class="text-light">Level</th>
+            <th class="text-light">Technique</th>
+            <th class="text-light">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="text-light">1️⃣</td><td class="text-light">Extend Thread</td><td class="text-light"><span class="badge badge-level">Educational</span></td></tr>
+          <tr><td class="text-light">2️⃣</td><td class="text-light">Implement Runnable</td><td class="text-light"><span class="badge badge-level">Professional</span></td></tr>
+          <tr><td class="text-light">3️⃣</td><td class="text-light">Anonymous Thread</td><td class="text-light"><span class="badge badge-level">Compact</span></td></tr>
+          <tr><td class="text-light">4️⃣</td><td class="text-light">Lambda Thread</td><td class="text-light"><span class="badge badge-level">Modern</span></td></tr>
+          <tr><td class="text-light">5️⃣</td><td class="text-light">Executor Framework</td><td class="text-light"><span class="badge badge-level">Production</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DIAGRAMS -->
+  <section class="container mb-5">
+    <h2 class="mb-4">🧬 Thread Lifecycle & Concurrency Map</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img class="img-fluid diagram" src="https://media.geeksforgeeks.org/wp-content/uploads/20240318155846/Lifecycle-and-States-of-a-Thread-in-Java-1.png" />
+      </div>
+      <div class="col-md-4">
+        <img class="img-fluid diagram" src="https://www.uml-diagrams.org/examples/java-7-concurrent-executors-uml-class-diagram-example.png" />
+      </div>
+      <div class="col-md-4">
+        <img class="img-fluid diagram" src="https://media.geeksforgeeks.org/wp-content/uploads/20210327160305/lifecycleofthread.png" />
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTENDING THREAD -->
+  <section class="container mb-5">
+    <h2 class="mb-4">1️⃣ Extending <code>Thread</code></h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h5>🧠 Mental Model</h5>
+          <p class="text-light">You are creating a <strong>new type of thread</strong>.</p>
+          <p class="fst-italic">“This <em>is</em> a thread — not a task using one.”</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h5>⚠️ Design Reality</h5>
+          <ul>
+            <li class="text-light">Single inheritance limitation</li>
+            <li class="text-light">Task tightly coupled to thread</li>
+            <li class="text-light">Not reusable with executors</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CODE -->
+  <section class="container mb-5">
+    <h3 class="mb-3">🧪 Code: Extending Thread</h3>
+    <pre><code>package com.shiv.threadverse.creation;
+
+public class ExtendingThreadDemo extends Thread {
+
+    @Override
+    public void run() {
+        System.out.println(
+            "Thread executing: " + Thread.currentThread().getName()
+        );
+    }
+
+    public static void main(String[] args) {
+        ExtendingThreadDemo thread = new ExtendingThreadDemo();
+        thread.setName("Extending-Thread-1");
+        thread.start();
+
+        System.out.println(
+            "Main executing: " + Thread.currentThread().getName()
+        );
+    }
+}
+</code></pre>
+  </section>
+
+  <!-- START VS RUN -->
+  <section class="container mb-5">
+    <h3 class="mb-3">💡 start() vs run()</h3>
+    <div class="table-responsive">
+      <table class="table table-dark table-bordered">
+        <tr>
+          <th class="text-light">Method</th>
+          <th class="text-light">What Really Happens</th>
+        </tr>
+        <tr>
+          <td class="text-light">start()</td>
+          <td class="text-light">Creates a new OS thread and call stack</td>
+        </tr>
+        <tr>
+          <td class="text-light">run()</td>
+          <td class="text-light">Just a normal method call</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- SENSEI -->
+  <section class="container mb-5">
+    <!-- ========== SYNCHRONIZATION · GATE 4 ========== -->
+<section class="container mb-4">
+  <h2 class="fw-bold">⚖️ Gate 4 · JVM Reality</h2>
+  <p class="text-light">Correctness first. Performance later.</p>
+</section>
+
+<div class="card p-4">
+<blockquote class="blockquote mb-0">
+        <p class="text-light">“Extending Thread is like welding the driver to the engine.
+        It moves… but it’s not reusable.”</p>
+        <footer class="blockquote-footer text-light">Sensei</footer>
+
+<!-- ================= GATE 2 ================= -->
+<section class="container mb-5 mt-5">
+  <hr class="mb-5" />
+  <h1 class="display-6 fw-bold text-center mb-4">🌿 Gate 2 · Implementing <code>Runnable</code></h1>
+  <p class="lead text-center">Where work is freed from workers — and architecture is born.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧠 Core Philosophy</h4>
+    <p class="fs-5"><strong>A thread is a worker.<br>A Runnable is a job.</strong></p>
+    <p class="text-light">The JVM doesn’t care <em>what</em> the job is — only <em>who</em> runs it.</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3 class="mb-4">🧬 Visual Model</h3>
+  <div class="row g-4">
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://www.boardinfinity.com/blog/content/images/2023/05/Runnable-Interface-in-Java.png" /></div>
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://media.geeksforgeeks.org/wp-content/uploads/20210327160305/lifecycleofthread.png" /></div>
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://i.sstatic.net/WfcGM.png" /></div>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3>🧪 Code: Implementing Runnable</h3>
+  <pre><code>package com.shiv.threadverse.creation;
+
+public class RunnableTask implements Runnable {
+
+    private final String taskName;
+
+    public RunnableTask(String taskName) {
+        this.taskName = taskName;
+    }
+
+    @Override
+    public void run() {
+        System.out.println(
+            "Task [" + taskName + "] executed by " +
+            Thread.currentThread().getName()
+        );
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h3>▶️ Running the Runnable</h3>
+  <pre><code>package com.shiv.threadverse.creation;
+
+public class RunnableDemo {
+
+    public static void main(String[] args) {
+
+        Runnable task = new RunnableTask("Data-Processing");
+
+        Thread worker = new Thread(task);
+        worker.setName("Worker-Thread-1");
+        worker.start();
+
+        System.out.println(
+            "Main thread: " + Thread.currentThread().getName()
+        );
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h3>🔍 Comparison</h3>
+  <div class="table-responsive">
+    <table class="table table-dark table-striped">
+      <tr><th class="text-light">Aspect</th><th class="text-light">Extends Thread</th><th class="text-light">Implements Runnable</th></tr>
+      <tr><td class="text-light">Inheritance</td><td class="text-light">Consumed</td><td class="text-light">Free</td></tr>
+      <tr><td class="text-light">Task Reuse</td><td class="text-light">❌</td><td class="text-light">✅</td></tr>
+      <tr><td class="text-light">Thread Pools</td><td class="text-light">❌</td><td class="text-light">✅</td></tr>
+      <tr><td class="text-light">Industry Usage</td><td class="text-light">Rare</td><td class="text-light"><strong>Standard</strong></td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3>🔁 Reusability Power</h3>
+  <pre><code>Runnable task = new RunnableTask("Audit");
+
+new Thread(task, "Worker-A").start();
+new Thread(task, "Worker-B").start();
+</code></pre>
+  <p class="fst-italic">Same task. Multiple workers.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <blockquote class="blockquote mb-0">
+      <p class="text-light">“A carpenter does not become the hammer.
+      He picks it up, uses it, and puts it down.”</p>
+      <footer class="blockquote-footer text-light">Sensei</footer>
+    </blockquote>
+  </div>
+</section>
+
+
+
+<!-- ================= GATE 3 ================= -->
+<section class="container mb-5 mt-5">
+  <hr class="mb-5" />
+  <h1 class="display-6 fw-bold text-center mb-4">🧪 Gate 3 · Anonymous Runnable</h1>
+  <p class="lead text-center">For tasks that live once — and vanish without ceremony.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧠 Why Anonymous Runnables Exist</h4>
+    <ul>
+      <li class="text-light">Task is small</li>
+      <li class="text-light">Used only once</li>
+      <li class="text-light">Not worth a separate class</li>
+    </ul>
+    <p class="fst-italic">Write the task where you use it.</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3>🧪 Code: Anonymous Runnable</h3>
+  <pre><code>package com.shiv.threadverse.creation;
+
+public class AnonymousRunnableDemo {
+
+    public static void main(String[] args) {
+
+        Thread worker = new Thread(new Runnable() {
+            @Override
+            public void run() {
+                System.out.println(
+                    "Anonymous task running in " +
+                    Thread.currentThread().getName()
+                );
+            }
+        });
+
+        worker.setName("Anonymous-Worker");
+        worker.start();
+
+        System.out.println(
+            "Main thread: " + Thread.currentThread().getName()
+        );
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <p class="text-light">✅ No separate class<br>✅ Runnable separation preserved</p>
+    <p class="text-light">❌ Verbose when logic grows</p>
+    <p class="fst-italic">Anonymous code is polite — it doesn’t demand a name.</p>
+  </div>
+</section>
+
+<!-- ================= GATE 4 ================= -->
+<section class="container mb-5 mt-5">
+  <hr class="mb-5" />
+  <h1 class="display-6 fw-bold text-center mb-4">⚡ Gate 4 · Lambda Threads</h1>
+  <p class="lead text-center">Same idea. Zero noise. Pure intent.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧠 Why Lambdas Work</h4>
+    <p class="text-light"><code>Runnable</code> has exactly one abstract method:</p>
+    <pre><code>void run();</code></pre>
+    <p class="text-light">That makes it a <strong>functional interface</strong>.</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3>🧪 Code: Lambda Thread</h3>
+  <pre><code>package com.shiv.threadverse.creation;
+
+public class LambdaThreadDemo {
+
+    public static void main(String[] args) {
+
+        Thread worker = new Thread(() ->
+            System.out.println(
+                "Lambda task running in " +
+                Thread.currentThread().getName()
+            )
+        );
+
+        worker.setName("Lambda-Worker");
+        worker.start();
+
+        System.out.println(
+            "Main thread: " + Thread.currentThread().getName()
+        );
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h3>🧬 Anonymous vs Lambda</h3>
+  <div class="table-responsive">
+    <table class="table table-dark table-striped">
+      <tr><th class="text-light">Feature</th><th class="text-light">Anonymous</th><th class="text-light">Lambda</th></tr>
+      <tr><td class="text-light">Lines of Code</td><td class="text-light">More</td><td class="text-light"><strong>Minimal</strong></td></tr>
+      <tr><td class="text-light">Readability</td><td class="text-light">Medium</td><td class="text-light"><strong>High</strong></td></tr>
+      <tr><td class="text-light">Boilerplate</td><td class="text-light">Heavy</td><td class="text-light"><strong>None</strong></td></tr>
+      <tr><td class="text-light">Industry Usage</td><td class="text-light">Declining</td><td class="text-light"><strong>Standard</strong></td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <blockquote class="blockquote mb-0">
+      <p class="text-light">“Anonymous classes showed us where the task lives.
+      Lambdas show us what the task is.”</p>
+      <footer class="blockquote-footer text-light">Sensei</footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="container text-center mb-5">
+  <h2>🚪 Gates Completed</h2>
+  <p class="text-light">Extending Thread · Runnable · Anonymous · Lambda</p>
+  <p class="lead text-light">You now create threads like a senior.</p>
+</section>
+
+<!-- ================= COORDINATION PACKAGE ================= -->
+<section class="container mb-5 mt-5 text-center">
+  <hr class="mb-4" />
+  <h1 class="display-5 fw-bold">🧭 PACKAGE: <code>com.shiv.threadverse.coordination</code></h1>
+  <p class="lead">Threads learning timing, patience, and order.</p>
+</section>
+
+<!-- ========== COORDINATION · GATE 1 ========== -->
+<section class="container mb-4">
+  <h2 class="fw-bold">🧭 Gate 1 · Passive Coordination</h2>
+  <p class="text-light">Threads wait without conversation. No locks released. No signals exchanged.</p>
+</section>
+<section class="container mb-5 mt-5">
+  <hr class="mb-5" />
+  <h1 class="display-6 fw-bold text-center mb-3">🧭 Coordination</h1>
+  <p class="lead text-center">Where threads stop racing — and begin listening.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧭 Package</h4>
+    <p><code>com.shiv.threadverse.coordination</code></p>
+    <p class="fst-italic">If creation was birth, coordination is manners.</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧠 The Big Idea</h4>
+    <p><strong>Coordination is not about safety — it is about timing.</strong></p>
+    <ul>
+      <li>❌ Not protecting data</li>
+      <li>✅ Controlling <em>when</em> threads act</li>
+    </ul>
+    <p>Safety belongs to synchronization. Here, we orchestrate order.</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3 class="mb-4">🧬 Thread Coordination Visuals</h3>
+  <div class="row g-4">
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://d8it4huxumps7.cloudfront.net/uploads/images/67529ba029405_thread_lifecycle_in_java.jpg?d=2000x2000" /></div>
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://media.geeksforgeeks.org/wp-content/uploads/50-1.png" /></div>
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://www.edureka.co/blog/wp-content/uploads/2019/09/Producer-consumer-example-Wait-and-Notify-in-Java-Edureka-6.png" /></div>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3>🧰 Coordination Toolkit</h3>
+  <div class="table-responsive">
+    <table class="table table-dark table-striped">
+      <thead>
+        <tr><th>Method</th><th>Purpose</th><th>Nature</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>join()</code></td><td>Wait for another thread</td><td>Blocking</td></tr>
+        <tr><td><code>sleep()</code></td><td>Pause current thread</td><td>Timed</td></tr>
+        <tr><td><code>yield()</code></td><td>Hint scheduler</td><td>Cooperative</td></tr>
+        <tr><td><code>wait()</code></td><td>Release lock & wait</td><td>Monitor-based</td></tr>
+        <tr><td><code>notify()</code></td><td>Wake one waiter</td><td>Signal</td></tr>
+        <tr><td><code>notifyAll()</code></td><td>Wake all waiters</td><td>Broadcast</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ========== COORDINATION · GATE 1 CONTENT ========== -->
+<section class="container mb-5">
+  <h3>1️⃣ join()</h3>()</code> — <em>“I’ll wait for you”</em></h2>
+  <pre><code>package com.shiv.threadverse.coordination;
+
+public class JoinDemo {
+
+    public static void main(String[] args) throws InterruptedException {
+
+        Thread worker = new Thread(() -> {
+            System.out.println("Worker started");
+            try {
+                Thread.sleep(2000);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+            }
+            System.out.println("Worker finished");
+        });
+
+        worker.start();
+        worker.join();
+
+        System.out.println("Main resumes after worker");
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>2️⃣ <code>sleep()</code> — <em>“Pause myself”</em></h2>
+  <pre><code>package com.shiv.threadverse.coordination;
+
+public class SleepDemo {
+
+    public static void main(String[] args) {
+        System.out.println("Task started");
+        try {
+            Thread.sleep(3000);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
+        System.out.println("Task resumed after sleep");
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>3️⃣ <code>yield()</code> — <em>“You may go first”</em></h2>
+  <pre><code>package com.shiv.threadverse.coordination;
+
+public class YieldDemo {
+
+    public static void main(String[] args) {
+
+        Runnable task = () -> {
+            for (int i = 1; i <= 5; i++) {
+                System.out.println(
+                    Thread.currentThread().getName() + " - " + i
+                );
+                Thread.yield();
+            }
+        };
+
+        new Thread(task, "Thread-A").start();
+        new Thread(task, "Thread-B").start();
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h3>🧬 Coordination vs Synchronization</h3>
+  <div class="table-responsive">
+    <table class="table table-dark table-striped">
+      <thead>
+        <tr><th>Aspect</th><th>Coordination</th><th>Synchronization</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Focus</td><td>Timing</td><td>Safety</td></tr>
+        <tr><td>Goal</td><td>Order</td><td>Correctness</td></tr>
+        <tr><td>Tools</td><td>join, sleep, wait</td><td>synchronized, locks</td></tr>
+        <tr><td>Locking</td><td>Usually no</td><td>Always</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <blockquote class="blockquote mb-0">
+      <p>“A rushed thread is a buggy thread. A patient thread finishes correctly.”</p>
+      <footer class="blockquote-footer text-light">Sensei</footer>
+    </blockquote>
+  </div>
+</section>
+
+<section class="container text-center mb-5">
+  <h2>🚪 Next Inner Gate</h2>
+  <p class="lead">wait() · notify() · notifyAll()</p>
+  <p>Where coordination becomes conversation.</p>
+</section>
+
+<!-- ========== COORDINATION · GATE 2 ========== -->
+<section class="container mb-4">
+  <h2 class="fw-bold">🔔 Gate 2 · Active Coordination</h2>
+  <p class="text-light">Threads communicate. Locks are released. Signals are exchanged.</p>
+</section>
+
+<!-- ================= WAIT / NOTIFY CHAPTER ================= -->
+<section class="container mb-5 mt-5">
+  <hr class="mb-5" />
+  <h1 class="display-6 fw-bold text-center mb-3">🔔 wait() · notify() · notifyAll()</h1>
+  <p class="lead text-center">Where threads stop waiting — and begin talking.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧠 Core Truth</h4>
+    <ul>
+      <li><code>wait()</code> releases the lock and sleeps</li>
+      <li><code>notify()</code> wakes one waiting thread</li>
+      <li><code>notifyAll()</code> wakes all waiting threads</li>
+    </ul>
+    <p class="fst-italic text-warning">⚠️ Must be called inside a synchronized block</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3 class="mb-4">🧬 Object Monitor Model</h3>
+  <div class="row g-4">
+    <div class="col-md-6"><img class="img-fluid diagram" src="https://media.geeksforgeeks.org/wp-content/uploads/20210103102822/waitnotify.png" /></div>
+    <div class="col-md-6"><img class="img-fluid diagram" src="https://substackcdn.com/image/fetch/%24s_%21MnUk%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdbcdd31d-bbaf-422d-8753-b310f7a7db39_863x602.png" /></div>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h2>🧱 Shared Resource</h2>
+  <pre><code>package com.shiv.threadverse.coordination;
+
+public class MessageBox {
+
+    private String message;
+    private boolean hasMessage = false;
+
+    public synchronized void produce(String msg) throws InterruptedException {
+        while (hasMessage) {
+            wait();
+        }
+        message = msg;
+        hasMessage = true;
+        System.out.println("Produced: " + msg);
+        notify();
+    }
+
+    public synchronized String consume() throws InterruptedException {
+        while (!hasMessage) {
+            wait();
+        }
+        hasMessage = false;
+        System.out.println("Consumed: " + message);
+        notify();
+        return message;
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>🧑‍🏭 Producer</h2>
+  <pre><code>public class Producer implements Runnable {
+    private final MessageBox box;
+    public Producer(MessageBox box) { this.box = box; }
+    public void run() {
+        try { box.produce("Hello from Producer"); }
+        catch (InterruptedException e) { Thread.currentThread().interrupt(); }
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>🧑‍🍳 Consumer</h2>
+  <pre><code>public class Consumer implements Runnable {
+    private final MessageBox box;
+    public Consumer(MessageBox box) { this.box = box; }
+    public void run() {
+        try { box.consume(); }
+        catch (InterruptedException e) { Thread.currentThread().interrupt(); }
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>▶️ Driver</h2>
+  <pre><code>public class WaitNotifyDemo {
+    public static void main(String[] args) {
+        MessageBox box = new MessageBox();
+        new Thread(new Producer(box), "Producer").start();
+        new Thread(new Consumer(box), "Consumer").start();
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h3>🔔 notify() vs notifyAll()</h3>
+  <div class="table-responsive">
+    <table class="table table-dark table-striped">
+      <thead>
+        <tr><th>Method</th><th>Behavior</th><th>Risk</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>notify()</td><td>Wakes one thread</td><td>Wrong thread may wake</td></tr>
+        <tr><td>notifyAll()</td><td>Wakes all threads</td><td>More CPU, safer</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <blockquote class="blockquote mb-0">
+      <p>“sleep() is silence. wait() is listening.”</p>
+      <footer class="blockquote-footer text-light">Sensei</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ================= SYNCHRONIZATION PACKAGE ================= -->
+<section class="container mb-5 mt-5 text-center">
+  <hr class="mb-4" />
+  <h1 class="display-5 fw-bold">🔐 PACKAGE: <code>com.shiv.threadverse.synchronization</code></h1>
+  <p class="lead">Protecting shared truth when threads collide.</p>
+</section>
+
+<!-- ========== SYNCHRONIZATION · GATE 1 ========== -->
+<section class="container mb-4">
+  <h2 class="fw-bold">🧨 Gate 1 · The Problem (Race Conditions)</h2>
+  <p class="text-light">When multiple threads write shared data without rules, truth collapses.</p>
+</section>
+<section class="container mb-5 mt-5">
+  <hr class="mb-5" />
+  <h1 class="display-6 fw-bold text-center mb-3">🔐 Synchronization — Protecting Shared Truth</h1>
+  <p class="lead text-center">Where correctness outweighs speed.</p>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>📦 Package</h4>
+    <p><code>com.shiv.threadverse.synchronization</code></p>
+    <p class="fst-italic">When multiple threads touch the same data, truth must be guarded.</p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <h4>🧠 The One Law of Synchronization</h4>
+    <p><strong>If two or more threads access shared mutable data, and at least one writes — synchronization is mandatory.</strong></p>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h3 class="mb-4">🧬 Synchronization Visuals</h3>
+  <div class="row g-4">
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://miro.medium.com/0%2Ax_7-bgHItXPSZMg3.png" /></div>
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AFWqsw7ZRpRGuHf50dLhi8Q.png" /></div>
+    <div class="col-md-4"><img class="img-fluid diagram" src="https://howtodoinjava.com/wp-content/uploads/2015/10/java-monitor.gif" /></div>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <h2>1️⃣ Race Condition — The Villain</h2>
+  <pre><code>package com.shiv.threadverse.synchronization;
+
+public class RaceConditionDemo {
+
+    private int count = 0;
+
+    public void increment() {
+        count++; // NOT atomic
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+        RaceConditionDemo demo = new RaceConditionDemo();
+
+        Thread t1 = new Thread(() -> {
+            for (int i = 0; i < 1000; i++) demo.increment();
+        });
+
+        Thread t2 = new Thread(() -> {
+            for (int i = 0; i < 1000; i++) demo.increment();
+        });
+
+        t1.start();
+        t2.start();
+        t1.join();
+        t2.join();
+
+        System.out.println("Final count: " + demo.count);
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <!-- ========== SYNCHRONIZATION · GATE 2 ========== -->
+<section class="container mb-4">
+  <h2 class="fw-bold">🔐 Gate 2 · Intrinsic Locks</h2>
+  <p class="text-light">The <code>synchronized</code> keyword and the JVM monitor.</p>
+</section>
+
+<h2>2️⃣ Synchronized Method (Object Lock)</h2>
+  <pre><code>public class SynchronizedMethodDemo {
+    private int count = 0;
+    public synchronized void increment() {
+        count++;
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>3️⃣ Synchronized Block (Fine-Grained)</h2>
+  <pre><code>public class SynchronizedBlockDemo {
+    private int count = 0;
+    private final Object lock = new Object();
+
+    public void increment() {
+        synchronized (lock) {
+            count++;
+        }
+    }
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h2>4️⃣ Object-Level Lock</h2>
+  <pre><code>public synchronized void task() {
+    System.out.println(Thread.currentThread().getName());
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <!-- ========== SYNCHRONIZATION · GATE 3 ========== -->
+<section class="container mb-4">
+  <h2 class="fw-bold">🏛️ Gate 3 · Lock Scope</h2>
+  <p class="text-light">Object-level vs Class-level locking.</p>
+</section>
+
+<h2>5️⃣ Static Synchronization (Class Lock)</h2>
+  <pre><code>public static synchronized void staticTask() {
+    System.out.println(Thread.currentThread().getName());
+}
+</code></pre>
+</section>
+
+<section class="container mb-5">
+  <h3>🧬 Object Lock vs Class Lock</h3>
+  <div class="table-responsive">
+    <table class="table table-dark table-striped">
+      <thead>
+        <tr><th>Aspect</th><th>Object Lock</th><th>Class Lock</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Scope</td><td>Per instance</td><td>Per class</td></tr>
+        <tr><td>Parallelism</td><td>Higher</td><td>Lower</td></tr>
+        <tr><td>Use Case</td><td>Instance data</td><td>Static data</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container mb-5">
+  <div class="card p-4">
+    <blockquote class="blockquote mb-0">
+      <p>“Speed lies. Correctness tells the truth.”</p>
+      <footer class="blockquote-footer text-light">Sensei</footer>
+    </blockquote>
+  </div>
+</section>
+
+</body>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- NEXT GATE -->
+  <section class="container text-center mb-5">
+    <h2>▶️ Next Gate</h2>
+    <p class="lead text-light">2️⃣ Implementing <code>Runnable</code></p>
+    <p class="fst-italic">Task ≠ Thread · Clean separation · Executor-ready</p>
+  </section>
+
+  <footer class="container text-center pb-4">
+    <hr />
+    <p class="text-light">ThreadVerse · Crafted for deep JVM understanding 🧵</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
